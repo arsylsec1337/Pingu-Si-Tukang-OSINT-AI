@@ -3,7 +3,7 @@
 > **AI Pintar buatan lokal yang siap jadi teman ngobrol sekaligus agent OSINT (Open Source Intelligence) kamu!**
 
 [![Live Demo](https://pomf2.lain.la/f/lnp615av.png)](https://pingu-osint.vercel.app/)
-[![Made with Love](https://img.shields.io/badge/Made%20with-❤️%20by%20Pingu-red?style=for-the-badge)]()
+[![Made with Love](https://img.shields.io/badge/Made%20with-❤️%20by%20Arsyl-red?style=for-the-badge)]()
 [![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)]()
 
 ---
